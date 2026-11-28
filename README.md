@@ -11,4 +11,4 @@ A GenAI-powered Streamlit assistant that helps families and communities navigate
 - **Follow-up chat** ("Ask about your air today") grounded in your location, AQI readings, household profile, and generated plan.
 - **English and Hindi** output support, plus **Community mode** for shareable neighborhood/school summaries.
 
-live URL link - https://urban-aqi-assistant.streamlit.app/
+Live URL link - https://urban-aqi-assistant.streamlit.app/
