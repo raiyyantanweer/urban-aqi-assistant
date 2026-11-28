@@ -12,3 +12,8 @@ A GenAI-powered Streamlit assistant that helps families and communities navigate
 - **English and Hindi** output support, plus **Community mode** for shareable neighborhood/school summaries.
 
 Live URL link - https://urban-aqi-assistant.streamlit.app/
+
+<img width="1535" height="723" alt="Screenshot 2026-11-28 234152" src="https://github.com/user-attachments/assets/5b49ff52-89dd-449a-9bb2-4a6795bbca39" />
+
+<img width="1535" height="731" alt="Screenshot 2026-11-28 234219" src="https://github.com/user-attachments/assets/f7b92f5b-018e-477a-b9c9-08b707fd2609" />
+
